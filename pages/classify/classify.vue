@@ -10,8 +10,6 @@
 			:item="item"
 			></theme-item>
 		</view>
-		
-		
 	</view>
 </template>
 
